@@ -1,0 +1,19 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "CloudGuardReadOnlyAudit",
+      "Effect": "Allow",
+      "Action": [
+        "sts:GetCallerIdentity",
+        "s3:ListAllMyBuckets", "s3:GetBucketAcl", "s3:GetBucketPolicy", "s3:GetBucketPublicAccessBlock",
+        "s3:GetEncryptionConfiguration", "s3:GetBucketVersioning",
+        "iam:GetAccountSummary", "iam:GetAccountPasswordPolicy", "iam:ListUsers", "iam:GetLoginProfile",
+        "iam:ListMFADevices", "iam:ListAccessKeys", "iam:ListPolicies", "iam:GetPolicyVersion",
+        "ec2:DescribeSecurityGroups", "ec2:DescribeVolumes",
+        "cloudtrail:DescribeTrails", "cloudtrail:GetTrailStatus"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
