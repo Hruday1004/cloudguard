@@ -28,13 +28,13 @@ A **read-only** Python CLI that audits an AWS account for common security miscon
 
 ```mermaid
 flowchart LR
-    CLI[cli.py<br/>scan | demo] --> SC[scanner.py<br/>run_scan]
-    SC -->|boto3 session| CK[checks/<br/>s3 iam ec2 cloudtrail]
-    CK -->|Finding objects| SC
-    SC -->|ScanResult + errors| RP[report.py<br/>console / JSON / Markdown]
-    RP --> OUT[stdout or file]
-    CLI -->|--fail-on high| EXIT[exit code 2 for CI]
-    DEMO[demo.py<br/>moto mock AWS] -.-> SC
+CLI["cli.py<br/>scan / demo"] --> SC["scanner.py<br/>run_scan"] 
+SC -->|"boto3 session"| CK["checks/<br/>s3, iam, ec2, cloudtrail"]
+CK -->|"Finding objects"| SC
+SC -->|"ScanResult + errors"| RP["report.py<br/>console / JSON / Markdown"]
+RP --> OUT["stdout or file"]
+CLI -->|"--fail-on high"| EXIT["exit code 2 for CI"]
+DEMO["demo.py<br/>moto mock AWS"] -.-> SC
 ```
 
 Design choices:
@@ -68,3 +68,4 @@ Tests cover both insecure and hardened resources, e.g. a bucket with Block Publi
 
 ## Possible extensions
 AWS Config / Security Hub integration, Terraform plan scanning, Azure/GCP support, HTML report, scheduled scans with SNS alerts.
+
