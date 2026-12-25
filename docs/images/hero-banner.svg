@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="CloudGuard - AWS Security Posture Scanner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070C18"/><stop offset="60%" stop-color="#0F172A"/><stop offset="100%" stop-color="#131B2E"/></linearGradient>
+    <radialGradient id="g1" cx="18%" cy="22%" r="52%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="85%" cy="76%" r="48%"><stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/><stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="60%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#10B981"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.06"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+    <rect width="1200" height="280" fill="url(#g1)"/>
+    <rect width="1200" height="280" fill="url(#g2)"/>
+    <rect width="1200" height="3" fill="url(#bar)"/>
+
+    <g transform="translate(60, 44)">
+      <rect width="276" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <circle cx="16" cy="14" r="4" fill="#38BDF8"/>
+      <text x="29" y="18" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" fill="#7DD3FC">READ-ONLY AWS SECURITY CLI</text>
+    </g>
+
+    <text x="60" y="128" font-family="-apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">CloudGuard</text>
+    <text x="60" y="164" font-family="-apple-system, sans-serif" font-size="18.5" fill="#CBD5E1">Audit S3, IAM, EC2/VPC &amp; CloudTrail — Live or Offline via Moto</text>
+
+    <g transform="translate(60, 200)" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#E2E8F0">
+      <rect x="0" width="90" height="30" rx="8" fill="#1E293B" stroke="#334155"/><text x="45" y="19" text-anchor="middle">Python</text>
+      <rect x="102" width="110" height="30" rx="8" fill="#1E293B" stroke="#334155"/><text x="157" y="19" text-anchor="middle">AWS / boto3</text>
+      <rect x="224" width="102" height="30" rx="8" fill="#1E293B" stroke="#334155"/><text x="275" y="19" text-anchor="middle">moto mock</text>
+      <rect x="338" width="106" height="30" rx="8" fill="#1E293B" stroke="#334155"/><text x="391" y="19" text-anchor="middle">21 pytests</text>
+    </g>
+
+    <g transform="translate(762, 48)">
+      <rect width="378" height="184" rx="14" fill="#0B1120" fill-opacity="0.92" stroke="#334155"/>
+      <text x="22" y="32" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#7DD3FC">$ python -m cloudguard demo</text>
+      <line x1="22" y1="46" x2="356" y2="46" stroke="#1E293B"/>
+      <text x="22" y="74" font-family="ui-monospace, Menlo, monospace" font-size="11.8" fill="#F87171">[CRITICAL] <tspan fill="#E2E8F0">S3-002 Public bucket ACL</tspan></text>
+      <text x="22" y="100" font-family="ui-monospace, Menlo, monospace" font-size="11.8" fill="#F87171">[CRITICAL] <tspan fill="#E2E8F0">EC2-001 SG open 0.0.0.0/0</tspan></text>
+      <text x="22" y="126" font-family="ui-monospace, Menlo, monospace" font-size="11.8" fill="#FBBF24">[HIGH]     <tspan fill="#E2E8F0">IAM-005 Console user no MFA</tspan></text>
+      <text x="22" y="156" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#6EE7B7">→ exit 2 on --fail-on high (CI gate)</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="17.5" fill="none" stroke="#1E293B"/>
+</svg>
