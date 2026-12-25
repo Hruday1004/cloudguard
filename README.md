@@ -1,5 +1,18 @@
-# CloudGuard - AWS Security Posture Scanner
+<div align="center">
 
+<img src="docs/images/hero-banner.svg" alt="CloudGuard — AWS Security Posture Scanner" width="100%" />
+
+<br/><br/>
+
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![AWS](https://img.shields.io/badge/AWS%20%2F%20boto3-0F172A?style=for-the-badge)
+![Moto](https://img.shields.io/badge/Moto%20Offline%20Demo-0F172A?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/21%20Tests-0F172A?style=for-the-badge&logo=pytest&logoColor=4ADE80)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=38BDF8)
+
+</div>
+
+---
 A **read-only** Python CLI that audits an AWS account for common security misconfigurations (S3, IAM, EC2/VPC, CloudTrail), rates each finding by severity and explains how to fix it. It can fail a CI pipeline when serious issues are found.
 
 > **Try it without an AWS account:** `python -m cloudguard demo` scans a deliberately insecure *mock* AWS environment (built with [moto](https://github.com/getmoto/moto)). See [`reports/sample-demo-report.md`](reports/sample-demo-report.md).
@@ -25,6 +38,9 @@ A **read-only** Python CLI that audits an AWS account for common security miscon
 | CT-001..004 | CloudTrail | No trail / no multi-region trail / log validation off / logging stopped | High-Medium |
 
 ## Architecture
+
+<img src="docs/images/architecture.svg" alt="CloudGuard Scan and CI Gate Architecture" width="100%" />
+
 
 ```mermaid
 flowchart LR
