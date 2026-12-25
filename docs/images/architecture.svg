@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="CloudGuard Scanning Architecture">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8"/></marker></defs>
+  <rect width="1200" height="220" rx="16" fill="#0B1120" stroke="#1E293B"/>
+  <text x="44" y="38" font-family="-apple-system, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Scan &amp; CI Gate Architecture</text>
+
+  <g transform="translate(44, 62)">
+    <rect width="194" height="122" rx="12" fill="#1E293B" stroke="#38BDF8"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7DD3FC">CLI ENTRY</text>
+    <text x="18" y="56" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">cli.py</text>
+    <text x="18" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">scan (AWS profile) or</text>
+    <text x="18" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">demo (moto mock mode)</text>
+  </g>
+  <line x1="238" y1="123" x2="270" y2="123" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(274, 62)">
+    <rect width="194" height="122" rx="12" fill="#1E293B" stroke="#22D3EE"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#67E8F9">ORCHESTRATOR</text>
+    <text x="18" y="56" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">scanner.py</text>
+    <text x="18" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">Read-only boto3 session</text>
+    <text x="18" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">&amp; graceful error capture</text>
+  </g>
+  <line x1="468" y1="123" x2="500" y2="123" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(504, 62)">
+    <rect width="194" height="122" rx="12" fill="#1E293B" stroke="#F59E0B"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FCD34D">SECURITY CHECKS</text>
+    <text x="18" y="56" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">checks/</text>
+    <text x="18" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">S3 · IAM · EC2/VPC</text>
+    <text x="18" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">&amp; CloudTrail controls</text>
+  </g>
+  <line x1="698" y1="123" x2="730" y2="123" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(734, 62)">
+    <rect width="194" height="122" rx="12" fill="#1E293B" stroke="#818CF8"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#A5B4FC">REPORTING</text>
+    <text x="18" y="56" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">report.py</text>
+    <text x="18" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">Console, JSON &amp;</text>
+    <text x="18" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">Markdown + fix steps</text>
+  </g>
+  <line x1="928" y1="123" x2="960" y2="123" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(964, 62)">
+    <rect width="192" height="122" rx="12" fill="#1E293B" stroke="#10B981"/>
+    <text x="18" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">CI ENFORCEMENT</text>
+    <text x="18" y="56" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">--fail-on high</text>
+    <text x="18" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">Exit code 2 blocks</text>
+    <text x="18" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">risky deploys in CI</text>
+  </g>
+</svg>
